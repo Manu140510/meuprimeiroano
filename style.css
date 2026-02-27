@@ -1,0 +1,27 @@
+.body{
+    background-image:url(fundo.png);
+    background-size: cover;
+}
+
+.lista{
+    border-radius: 15px;
+    background-color: rgba(107, 27, 235, 0.377);
+    border: 1px solid black;
+    width: 450px;
+    height: 200px;
+    margin-left: 400px;
+    margin-top: 100px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.432);
+    font: bold 15px Arial, sans-serif;
+}
+
+.h1{
+    text-align: center;
+    padding-top: 95px;
+    font: bold 30px Arial, sans-serif;
+}
+
+.h4{
+    text-align: center;
+    font: bold 15px Arial, sans-serif;
+}
